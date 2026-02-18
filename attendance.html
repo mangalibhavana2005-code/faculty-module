@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mark Attendance - Bheema Institute of Technology and Science</title>
+    <link rel="stylesheet" href="attendance_style.css">
+</head>
+<body>
+
+<header>
+    <h2>Bheema Institute of Technology and Science</h2>
+    <p>Mark Student Attendance</p>
+</header>
+
+<div class="container">
+
+    <!-- Class Selection -->
+    <div class="class-select">
+        <label>Select Class:</label>
+        <select id="classSelect">
+            <option value="">--Select--</option>
+            <option value="2A">2nd Year - A</option>
+            <option value="3B">3rd Year - B</option>
+        </select>
+
+        <button onclick="loadStudents()">Load Students</button>
+    </div>
+
+    <!-- Attendance Section -->
+    <div id="attendanceSection" style="display:none;">
+
+        <table id="attendanceTable">
+            <thead>
+                <tr>
+                    <th>Roll No</th>
+                    <th>Name</th>
+                    <th>Mark Attendance</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <button onclick="saveAttendance()">Save Attendance</button>
+
+        <h3>Attendance Summary</h3>
+
+        <table id="summaryTable">
+            <thead>
+                <tr>
+                    <th>Roll No</th>
+                    <th>Name</th>
+                    <th>Total Present</th>
+                    <th>Total Absent</th>
+                    <th>Attendance %</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+    </div>
+
+</div>
+
+<script src="attendance.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Notes - Bheema Institute of Technology and Science</title>
+    <link rel="stylesheet" href="upload_style.css">
+</head>
+<body>
+
+    <header>
+        <h2>Bheema Institute of Technology and Science</h2>
+        <p>Upload Study Materials</p>
+    </header>
+
+    <div class="container">
+
+        <form action="#" method="POST" enctype="multipart/form-data">
+
+            <label>Subject</label>
+            <select required>
+                <option value="">-- Select Subject --</option>
+                <option>Data Structures</option>
+                <option>Database Management Systems</option>
+                <option>Computer Networks</option>
+            </select>
+
+            <label>Title</label>
+            <input type="text" placeholder="Enter Notes Title" required>
+
+            <label>Description</label>
+            <textarea rows="4" placeholder="Enter short description"></textarea>
+
+            <label>Upload File (PDF / PPT / DOC)</label>
+            <input type="file" accept=".pdf,.ppt,.pptx,.doc,.docx" required>
+
+            <button type="submit">Upload Notes</button>
+
+        </form>
+
+        <div class="back-btn">
+            <a href="faculty_dashboard.html">
+                <button>⬅ Back to Dashboard</button>
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>

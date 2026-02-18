@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f4f6f9;
+}
+
+header {
+    background-color: #004e92;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.container {
+    padding: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #004e92;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    text-align: center;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+button {
+    padding: 6px 12px;
+    margin: 2px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.present-btn {
+    background-color: green;
+    color: white;
+}
+
+.absent-btn {
+    background-color: red;
+    color: white;
+}
+
+.active-present {
+    background-color: darkgreen !important;
+}
+
+.active-absent {
+    background-color: darkred !important;
+}

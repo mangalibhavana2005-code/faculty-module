@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>External Exams - BIT</title>
+    <link rel="stylesheet" href="external_exams_style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Bheema Institute of Technology and Science</h2>
+    <h3>External Exams Management</h3>
+
+    <form id="examForm">
+
+        <!-- Select Class -->
+        <label>Select Class:</label>
+        <select id="classSelect" required>
+            <option value="">-- Select Class --</option>
+            <option value="CSE-2A">CSE 2A</option>
+            <option value="CSE-3A">CSE 3A</option>
+            <option value="ECE-2A">ECE 2A</option>
+        </select>
+
+        <!-- Semester -->
+        <label>Semester:</label>
+        <select id="semester" required>
+            <option value="">-- Select Semester --</option>
+            <option value="Sem 1">Semester 1</option>
+            <option value="Sem 2">Semester 2</option>
+            <option value="Sem 3">Semester 3</option>
+            <option value="Sem 4">Semester 4</option>
+        </select>
+
+        <!-- Subject -->
+        <label>Subject:</label>
+        <input type="text" id="subject" placeholder="Enter Subject Name" required>
+
+        <!-- Exam Date -->
+        <label>Exam Date:</label>
+        <input type="date" id="examDate" required>
+
+        <button type="submit" class="save-btn">Add Exam</button>
+        <button type="button" class="back-btn" onclick="goBack()">Back</button>
+    </form>
+
+    <h3>Scheduled External Exams</h3>
+    <table id="examTable">
+        <thead>
+            <tr>
+                <th>Class</th>
+                <th>Semester</th>
+                <th>Subject</th>
+                <th>Date</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+
+</div>
+
+<script src="external_exams.js"></script>
+</body>
+</html>

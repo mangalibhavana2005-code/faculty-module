@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Mid Marks - Bheema Institute of Technology and Science</title>
+    <link rel="stylesheet" href="mid_marks_style.css">
+</head>
+<body>
+
+<header>
+    <h2>Bheema Institute of Technology and Science</h2>
+    <p>Upload Mid & Assignment Marks</p>
+</header>
+
+<div class="container">
+
+    <!-- Class & Subject Selection -->
+    <div class="selection">
+        <label>Select Class:</label>
+        <select id="classSelect">
+            <option value="">-- Select Class --</option>
+            <option value="2A">2nd Year - A</option>
+            <option value="3B">3rd Year - B</option>
+        </select>
+
+        <label>Select Subject:</label>
+        <select id="subjectSelect">
+            <option value="">-- Select Subject --</option>
+            <option>Data Structures</option>
+            <option>Database Management Systems</option>
+            <option>Computer Networks</option>
+        </select>
+
+        <button onclick="loadStudents()">Load Students</button>
+    </div>
+
+    <!-- Marks Table -->
+    <div id="marksSection" style="display:none;">
+
+        <table id="marksTable">
+            <thead>
+                <tr>
+                    <th>Roll No</th>
+                    <th>Name</th>
+                    <th>Mid-1</th>
+                    <th>Mid-2</th>
+                    <th>Assignment</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <button onclick="saveMarks()">Save Marks</button>
+
+    </div>
+
+    <div class="back-btn">
+        <a href="faculty_dashboard.html">
+            <button>⬅ Back to Dashboard</button>
+        </a>
+    </div>
+
+</div>
+
+<script src="mid_marks.js"></script>
+
+</body>
+</html>

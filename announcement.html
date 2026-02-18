@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faculty Announcement</title>
+    <link rel="stylesheet" href="announcement_style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Send Announcement</h2>
+
+    <!-- Select Class -->
+    <label>Select Class:</label>
+    <select id="classSelect">
+        <option value="">-- Select Class --</option>
+        <option value="All Classes">All Classes</option>
+        <option value="CSE-1">CSE-1</option>
+        <option value="CSE-2">CSE-2</option>
+        <option value="ECE-1">ECE-1</option>
+        <option value="EEE-1">EEE-1</option>
+    </select>
+
+    <!-- Announcement Message -->
+    <label>Announcement Message:</label>
+    <textarea id="message" placeholder="Enter announcement (Holiday, Exam Results, etc.)"></textarea>
+
+    <button onclick="sendAnnouncement()">Send</button>
+    <button onclick="goBack()">Back</button>
+</div>
+
+<hr>
+
+<div class="container">
+    <h2>Sent Announcements</h2>
+
+    <table id="announcementTable">
+        <tr>
+            <th>Class</th>
+            <th>Message</th>
+            <th>Date</th>
+        </tr>
+    </table>
+</div>
+
+<script src="announcement.js"></script>
+</body>
+</html>

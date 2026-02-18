@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Assignment - Bheema Institute of Technology and Science</title>
+    <link rel="stylesheet" href="assignment_style.css">
+</head>
+<body>
+
+<header>
+    <h2>Bheema Institute of Technology and Science</h2>
+    <p>Upload Assignment Questions</p>
+</header>
+
+<div class="container">
+
+    <form id="assignmentForm">
+
+        <!-- Select Class -->
+        <label>Select Class</label>
+        <select id="classSelect" required>
+            <option value="">-- Select Class --</option>
+            <option value="2A">2nd Year - A</option>
+            <option value="3B">3rd Year - B</option>
+        </select>
+
+        <!-- Select Subject -->
+        <label>Select Subject</label>
+        <select id="subjectSelect" required>
+            <option value="">-- Select Subject --</option>
+            <option>Data Structures</option>
+            <option>Database Management Systems</option>
+            <option>Computer Networks</option>
+        </select>
+
+        <!-- Assignment Title -->
+        <label>Assignment Title</label>
+        <input type="text" id="title" placeholder="Enter Assignment Title" required>
+
+        <!-- Due Date -->
+        <label>Due Date</label>
+        <input type="date" id="dueDate" required>
+
+        <!-- Assignment Questions -->
+        <label>Assignment Questions</label>
+        <textarea id="questions" rows="6" placeholder="Enter assignment questions here..." required></textarea>
+
+        <!-- Optional File Upload -->
+        <label>Upload PDF (Optional)</label>
+        <input type="file" accept=".pdf">
+
+        <button type="submit">Upload Assignment</button>
+
+    </form>
+
+    <hr>
+
+    <h3>Uploaded Assignments</h3>
+
+    <table id="assignmentTable">
+        <thead>
+            <tr>
+                <th>Class</th>
+                <th>Subject</th>
+                <th>Title</th>
+                <th>Due Date</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+</div>
+
+<script src="assignment.js"></script>
+
+</body>
+</html>
